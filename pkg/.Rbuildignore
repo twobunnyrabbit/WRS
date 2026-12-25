@@ -1,3 +1,11 @@
-Store$
-Rcheck$
-history$
+\.DS_Store$
+\.Rcheck$
+\.Rhistory$
+^WRS\.Rcheck$
+^R-new$
+^R-new\.BEFORE-DEDUP$
+^R\.ORIGINAL-BACKUP$
+^Rallfun-v45\.R\.OLD$
+^build-output.*\.txt$
+^check-output.*\.txt$
+^duplicate-functions-resolution\.md$

@@ -1,5 +1,7 @@
 # WRS Refactoring Status Summary
-## Post-Context Overrun Review - 2026-01-04
+## Post-Context Overrun Review - 2026-01-04 (Archived Snapshot)
+
+> **Superseded Note:** This file is a point-in-time snapshot from **2026-01-04**. Subsequent commits on **2026-01-05 – 2026-01-06** completed roxygen2 `.Rd` generation (`1,866` man pages in `pkg/man/`), resolved Phase 5 `R CMD check` installation warnings (`af56897`), and added the complete [`FUNCTION-REFERENCE.md`](FUNCTION-REFERENCE.md) (`1264f13`).
 
 ---
 

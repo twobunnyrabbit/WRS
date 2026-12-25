@@ -1,27 +1,39 @@
-# WRS #
-[![Last-changedate](https://img.shields.io/badge/last%20change-2025--10--29-yellowgreen.svg)](/commits/master)
-[![packageversion](https://img.shields.io/badge/Package%20version-0.45-orange.svg?style=flat-square)](commits/master)
+# WRS
 
+[![Package version](https://img.shields.io/badge/Package%20version-0.46-brightgreen.svg)](commits/master)
+[![R](https://img.shields.io/badge/R-modular%20%2B%20roxygen2-blue.svg)](FUNCTION-REFERENCE.md)
 
-A package of R.R. Wilcox' robust statistics functions.
-For more information, see [http://dornsife.usc.edu/labs/rwilcox/software/](http://dornsife.usc.edu/labs/rwilcox/software/).
+A complete, modularized R package of **Rand R. Wilcox’s** robust statistics functions (v0.46), refactored from `nicebread/WRS` into 20 topic modules in `pkg/R/` with roxygen2 documentation (`1,866` `.Rd` man pages) and a searchable [Function Reference Guide](FUNCTION-REFERENCE.md).
 
-**Note: Version 0.45 (2025-10-29) is the final update of the WRS package. No further updates are planned.**
+For background on Rand Wilcox’s software and *Introduction to Robust Estimation and Hypothesis Testing (5th Edition)*, see [http://dornsife.usc.edu/labs/rwilcox/software/](http://dornsife.usc.edu/labs/rwilcox/software/).
 
-## Installation ##
+## Installation
 
 ```r
-# first: install dependent packages
-install.packages(c("MASS", "akima", "robustbase"))
+# 1. Install remotes and core required dependencies
+install.packages(c("remotes", "MASS", "akima", "robustbase"))
 
-# second: install suggested packages
-install.packages(c("akima", "cobs", "robust", "mgcv", "scatterplot3d", "quantreg", "rrcov", "lars", "pwr", "trimcluster", "mc2d", "psych", "Rfit", "DepthProc", "class", "fda", "rankFD"))
+# 2. (Optional, macOS/Linux) Install modernized C++11 accelerators (WRScpp v2.0.0)
+remotes::install_github("twobunnyrabbit/WRScpp")
 
-# third: install an additional package which provides some C functions
-# install.packages("devtools")
-# NOTE: This seems to be stalled and not functional any more
-# devtools::install_github("mrxiaohe/WRScpp")
-
-# fourth: install WRS
-install_github("nicebread/WRS", subdir="pkg")
+# 3. Install WRS (v0.46) from pkg/ subdirectory
+remotes::install_github("twobunnyrabbit/WRS", subdir = "pkg")
 ```
+
+### Optional Suggested Packages
+
+Many specialized functions use optional CRAN packages. Install any you need on demand, for example:
+
+```r
+install.packages(c(
+  "cobs", "robust", "mgcv", "scatterplot3d", "quantreg", "rrcov",
+  "lars", "pwr", "trimcluster", "mc2d", "psych", "Rfit", "DepthProc",
+  "class", "fda", "e1071", "rankFD"
+))
+```
+
+## Notes
+
+- **Namespace compatibility:** `WRS` and CRAN’s `WRS2` share several function names (`yuen`, `yuenbt`, `wincor`, `winvar`, `trimse`, `mest`) with different signatures (`WRS` uses Wilcox’s native vector/list signatures). Avoid loading both packages in the same R session.
+- **Function Reference:** Browse [FUNCTION-REFERENCE.md](FUNCTION-REFERENCE.md) for an organized index of functions across all modules.
+- **Credits:** Based on Rand R. Wilcox’s `Rallfun` collection and Felix Schönbrodt’s upstream [`nicebread/WRS`](https://github.com/nicebread/WRS) packaging.

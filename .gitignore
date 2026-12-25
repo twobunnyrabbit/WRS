@@ -1,8 +1,19 @@
+# OS artifacts
 .DS_Store
+Thumbs.db
 
-# History files
+# R session & history files
 .Rhistory
 .Rapp.history
+.RData
+.Ruserdata
+Rplots.pdf
 
-# Example code in package build process
+# Package build & R CMD check outputs
+*.tar.gz
+*.Rcheck/
 *-Ex.R
+check-output*.txt
+check-output*.log
+check_output.txt
+build-output*.txt

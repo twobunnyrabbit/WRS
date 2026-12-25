@@ -3,10 +3,10 @@ Package: WRS
 Type: Package
 Title: A Package of R.R. Wilcox' Robust Statistics Functions
 Version: 0.46
-Date: 2025-12-31
+Date: 2026-01-06
 Author: Rand R. Wilcox <rwilcox@usc.edu>
 Maintainer: Felix Schönbrodt <felix@nicebread.de>
-URL: https://github.com/nicebread/WRS/
+URL: https://github.com/twobunnyrabbit/WRS
 Contact: <mailto:rwilcox@usc.edu>
 Imports:
     methods,
@@ -30,33 +30,32 @@ Suggests:
     DepthProc,
     class,
     fda,
-	e1071,
-	rankFD,
-	bcaboot,
-	mrfDepth,
-	glmnet,
-	randomForest,
-	WRScpp,
-	nnet,
-	neuralnet,
-	mboost,
-	gbm,
-	DetMCD,
-	ICSOutlier,
-	ROCR,
-	trimcluster,
-	tseries,
-	hqreg,
-	enetLTS,
-	ddalpha,
-	ggplot2,
-	viridis,
-	tidyverse,
-	reshape,
-	plotrix,
-	hrbrthemes,
-	ragg,
-	segmented
+    e1071,
+    rankFD,
+    bcaboot,
+    mrfDepth,
+    glmnet,
+    randomForest,
+    WRScpp,
+    nnet,
+    neuralnet,
+    mboost,
+    gbm,
+    DetMCD,
+    ICSOutlier,
+    ROCR,
+    tseries,
+    hqreg,
+    enetLTS,
+    ddalpha,
+    ggplot2,
+    viridis,
+    tidyverse,
+    reshape,
+    plotrix,
+    hrbrthemes,
+    ragg,
+    segmented
 Description: This is a packaged version of the robust statistic functions
     provided by R. R. Wilcox (http://dornsife.usc.edu/labs/rwilcox/software/).
 License: file LICENSE
